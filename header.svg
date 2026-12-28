@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="S.A. Hari Ganesh, Data Analyst">
+<style>
+text{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.b{transform-box:fill-box;transform-origin:bottom;animation:g 1s cubic-bezier(.2,.8,.2,1) both,p 5s ease-in-out 1.4s infinite alternate}
+@keyframes g{from{transform:scaleY(0)}}@keyframes p{to{transform:scaleY(.72)}}
+.l{stroke-dasharray:620;stroke-dashoffset:620;animation:d 2s .6s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}
+.t{opacity:0;animation:t 12s infinite}@keyframes t{0%{opacity:0;transform:translateY(12px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-10px)}}
+.dot{animation:o 2s infinite}@keyframes o{50%{r:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.l{stroke-dashoffset:0}.t1{opacity:1}}
+</style>
+<rect x="1" y="1" width="998" height="298" rx="20" fill="#fff" stroke="#d5d9ee" stroke-width="2"/>
+<text x="48" y="118" font-size="50" font-weight="700" fill="#10163a">S.A. Hari Ganesh</text>
+<text x="48" y="160" font-size="25" fill="#4a5075">Data Analyst, Chennai</text>
+<g font-size="25" font-weight="600" fill="#1226aa">
+<text class="t t1" x="48" y="222">Power BI, DAX and row-level security</text>
+<text class="t" style="animation-delay:3s" x="48" y="222">SQL Server, ClickHouse and Redshift</text>
+<text class="t" style="animation-delay:6s" x="48" y="222">ETL with Python, Polars and SQL</text>
+<text class="t" style="animation-delay:9s" x="48" y="222">Claude Code and MCP workflows</text></g>
+<g fill="#5a70f5">
+<rect class="b" x="590" y="190" width="42" height="60" rx="6"/><rect class="b" style="animation-delay:.1s,1.6s" x="648" y="160" width="42" height="90" rx="6"/><rect class="b" style="animation-delay:.2s,1.2s" x="706" y="175" width="42" height="75" rx="6"/><rect class="b" style="animation-delay:.3s,1.9s" x="764" y="130" width="42" height="120" rx="6" fill="#1226aa"/><rect class="b" style="animation-delay:.4s,1.5s" x="822" y="145" width="42" height="105" rx="6"/><rect class="b" style="animation-delay:.5s,2s" x="880" y="95" width="42" height="155" rx="6" fill="#1226aa"/></g>
+<path d="M580 250H940" stroke="#d5d9ee" stroke-width="2"/>
+<path class="l" d="M611 160 669 128 727 142 785 92 843 108 901 55" fill="none" stroke="#ff5a1f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="dot" cx="901" cy="55" r="7" fill="#ff5a1f"/>
+</svg>
